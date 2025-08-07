@@ -1,0 +1,24 @@
+# MCPHost Configuration File
+# All command-line flags can be configured here
+
+# MCP Servers configuration
+mcpServers:
+  test:
+    url: "http://localhost:32900/mcp"
+    transport: streamable
+    headers:
+      - 'Authorization: Bearer [your jwt token]'
+
+
+# Application settings (all optional)
+model: "ollama:qwen3:1.7b"
+# max-steps: 20                                # Maximum agent steps (0 for unlimited)
+# debug: false                                 # Enable debug logging
+# system-prompt: "[your path to project]/mcp-preview/prompts/status.txt"
+
+# Model generation parameters (all optional)
+# max-tokens: 4096                             # Maximum tokens in response
+# temperature: 0.7                             # Randomness (0.0-1.0)
+# top-p: 0.95                                  # Nucleus sampling (0.0-1.0)
+# top-k: 40                                    # Top K sampling
+# stop-sequences: ["Human:", "Assistant:"]     # Custom stop sequences
